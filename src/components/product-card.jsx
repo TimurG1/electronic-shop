@@ -8,7 +8,7 @@ ProductCard.propTypes = {
     isNew: PropTypes.bool,
     name: PropTypes.string,
     inStock: PropTypes.bool,
-    price: PropTypes.number
+    price: PropTypes.number,
   },
 };
 
@@ -30,11 +30,23 @@ export function ProductCard({ product }) {
       <img src={product.image} alt="" className="card-img" />
       {product.isNew && <span className="card-new">New</span>}
       <h3 className="card-title">{product.name}</h3>
-      <span className="card-price">{product.price}</span>
+      {product.discount === 0 ? (
+        <span className="card-price">${product.price}</span>
+      ) : (
+        <>
+          <span className="card-discount">-{product.discount}%</span>
+          <div className="card-wrap">
+            <span className="card-price old-price">${product.price}</span>
+            <span className="card-price new-price">
+              ${product.price - product.price * (product.discount / 100)}
+            </span>
+          </div>
+        </>
+      )}
+
       <button className="card-btn" disabled={!product.inStock}>
         В корзину
       </button>
     </li>
   );
 }
-
