@@ -1,5 +1,4 @@
 import PropTypes from "prop-types";
-import { products } from "../data/data";
 
 // jsx
 ProductCard.propTypes = {
@@ -24,6 +23,7 @@ ProductCard.propTypes = {
 // };
 
 // export function ProductCard({ props } : {props : ProductCardType})
+
 export function ProductCard({ product }) {
   return (
     <li className="card">
