@@ -7,7 +7,7 @@ export const products = [
     discount: 25,
     inStock: true,
     isNew: false,
-    image: "/images/headphones.jpg",
+    image: "./images/headphones.jpg",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ export const products = [
     discount: 0,
     inStock: true,
     isNew: true,
-    image: "/images/keyboard.jpg",
+    image: "./images/keyboard.jpg",
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ export const products = [
     discount: 0,
     inStock: false,
     isNew: false,
-    image: "/images/mouse.jpg",
+    image: "./images/mouse.jpg",
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ export const products = [
     discount: 20,
     inStock: true,
     isNew: false,
-    image: "/images/speaker.jpg",
+    image: "./images/speaker.jpg",
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ export const products = [
     discount: 10,
     inStock: true,
     isNew: false,
-    image: "/images/watch.jpg",
+    image: "./images/watch.jpg",
   },
   {
     id: 6,
@@ -57,6 +57,6 @@ export const products = [
     discount: 0,
     inStock: true,
     isNew: true,
-    image: "/images/earbuds.jpg",
+    image: "./images/earbuds.jpg",
   },
 ];

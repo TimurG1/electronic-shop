@@ -1,15 +1,13 @@
-import PropTypes from "prop-types";
-
 // jsx
-ProductCard.propTypes = {
-  product: {
-    image: PropTypes.string,
-    isNew: PropTypes.bool,
-    name: PropTypes.string,
-    inStock: PropTypes.bool,
-    price: PropTypes.number,
-  },
-};
+// ProductCard.propTypes = {
+//   product: {
+//     image: PropTypes.string,
+//     isNew: PropTypes.bool,
+//     name: PropTypes.string,
+//     inStock: PropTypes.bool,
+//     price: PropTypes.number,
+//   },
+// };
 
 // tsx
 // type ProductCardType = {
